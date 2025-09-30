@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "oop-2025-30-09-b-switch-exceptions-76990", "oop-2025-30-09-b-switch-exceptions-76990\oop-2025-30-09-b-switch-exceptions-76990.csproj", "{CC72742D-8912-4B00-BB92-9F5D167D0710}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC72742D-8912-4B00-BB92-9F5D167D0710}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC72742D-8912-4B00-BB92-9F5D167D0710}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC72742D-8912-4B00-BB92-9F5D167D0710}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC72742D-8912-4B00-BB92-9F5D167D0710}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA0AD775-FA25-41A2-9AEC-1E1005B96958}
+	EndGlobalSection
+EndGlobal
